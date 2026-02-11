@@ -31,7 +31,8 @@
                 <li><a href="#exhibits">Exhibits</a></li>
                 <li><a href="#visit">Visit</a></li>
                 <li><a href="#conservation">Conservation</a></li>
-                <li><a href="#contact" class="btn btn-primary">Get Tickets</a></li>
+                <li><a href="#contact-us">Contact</a></li>
+                <li><a href="#visit" class="btn btn-primary">Get Tickets</a></li>
             </ul>
         </div>
     </header>
@@ -118,20 +119,50 @@
             </div>
         </section>
 
-        <section id="conservation" class="section-padding container">
-            <div class="glass" style="padding: var(--space-xl); text-align: center;">
-                <h2 class="reveal">Protecting Our Oceans</h2>
-                <p class="reveal" style="max-width: 800px; margin-inline: auto; margin-block: var(--space-m);">Aqua Blue
-                    is committed to marine conservation and research. 10% of every ticket goes directly to ocean cleanup
-                    and coral restoration projects worldwide.</p>
-                <a href="#" class="reveal btn btn-primary"
-                    style="background-color: transparent; border: 2px solid var(--clr-teal-400); color: var(--clr-teal-400);">Learn
-                    More About Our Impact</a>
+        <section id="contact-us" class="section-padding container">
+            <h2 class="reveal">Get In Touch</h2>
+            <p class="reveal" style="margin-bottom: var(--space-l);">Have questions? We'd love to hear from you. Drop us
+                a message below.</p>
+
+            <div class="contact-container reveal">
+                <form id="contact-form" action="https://formspree.io/f/xnjbjlgl" method="POST"
+                    class="glass contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="What is this about?">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your message..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="submit-btn">Send Message</button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+
+                <div class="contact-map glass">
+                    <div class="map-placeholder">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <p>123 Deep Sea Ave, Blue Bay</p>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer id="contact">
+    <footer id="footer">
         <div class="container footer-content">
             <div class="footer-about">
                 <div class="logo" style="margin-bottom: var(--space-s);">AQUA BLUE</div>
