@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqua Blue | Immersive Aquarium Experience</title>
+    <meta name="description"
+        content="Explore the wonders of the deep at Aqua Blue. A world-class aquarium featuring sharks, jellyfish, and vibrant coral reefs.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="container nav">
+            <a href="#" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 16c.5 0 1.5 0 2-2 1.5-6 4.5-8 8-8s6.5 2 8 8c.5 2 1.5 2 2 2" />
+                    <path d="M12 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" />
+                    <path d="m8 14 1.5 2.5a2 2 0 0 0 3.4 0L14.4 14" />
+                </svg>
+                AQUA BLUE
+            </a>
+            <ul class="nav-links">
+                <li><a href="#exhibits">Exhibits</a></li>
+                <li><a href="#visit">Visit</a></li>
+                <li><a href="#conservation">Conservation</a></li>
+                <li><a href="#contact" class="btn btn-primary">Get Tickets</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-bg">
+                <img src="images/hero_underwater.png" alt="Deep sea background">
+            </div>
+            <div class="container hero-content">
+                <h1>Dive Into the <span>Unknown</span></h1>
+                <p>Experience the ocean like never before. From the bioluminescent depths to the vibrant shallows, Aqua
+                    Blue is your portal to the marine world.</p>
+                <div class="hero-btns">
+                    <a href="#exhibits" class="btn btn-primary">Explore Exhibits</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="exhibits" class="section-padding container">
+            <h2 class="reveal">Ocean Wonders</h2>
+            <p class="reveal" style="margin-bottom: var(--space-l);">Discover thousands of species across our immersive
+                habitats.</p>
+
+            <div class="exhibits-grid">
+                <div class="exhibit-card reveal">
+                    <img src="https://images.unsplash.com/photo-1560273074-c93173de756d?auto=format&fit=crop&w=800&q=80"
+                        alt="A great white shark">
+                    <div class="exhibit-info">
+                        <h3>Apex Predators</h3>
+                        <p>Witness the power and grace of the ocean's top hunters.</p>
+                    </div>
+                </div>
+                <div class="exhibit-card reveal">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80"
+                        alt="Glowing jellyfish">
+                    <div class="exhibit-info">
+                        <h3>Neon Depths</h3>
+                        <p>Explore the mesmerizing, bioluminescent world of jellyfish.</p>
+                    </div>
+                </div>
+                <div class="exhibit-card reveal">
+                    <img src="images/exhibit_coral.png" alt="Vibrant coral reef">
+                    <div class="exhibit-info">
+                        <h3>Coral Kingdoms</h3>
+                        <p>A kaleidoscope of color in our tropical reef ecosystems.</p>
+                    </div>
+                </div>
+                <div class="exhibit-card reveal">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80"
+                        alt="Sea turtle swimming">
+                    <div class="exhibit-info">
+                        <h3>Gentle Giants</h3>
+                        <p>Meet our sea turtles and learn about their epic journeys.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="visit" class="section-padding container reveal">
+            <div class="visit-container">
+                <div class="visit-info">
+                    <h2>Plan Your Visit</h2>
+                    <p>Located in the heart of Blue Bay, Aqua Blue offers an unforgettable experience for all ages.</p>
+                    <div class="visit-card glass">
+                        <h3>Opening Hours</h3>
+                        <p>Monday - Friday: 10:00 AM - 6:00 PM</p>
+                        <p>Saturday - Sunday: 9:00 AM - 8:00 PM</p>
+                    </div>
+                    <div class="visit-card glass">
+                        <h3>Ticket Prices</h3>
+                        <p>Adults: $25.00</p>
+                        <p>Children (3-12): $15.00</p>
+                        <p>Seniors (65+): $20.00</p>
+                    </div>
+                </div>
+                <div class="visit-cta">
+                    <div class="glass" style="padding: var(--space-l); text-align: center;">
+                        <h3>Ready to Dive In?</h3>
+                        <p style="margin-block: var(--space-m);">Book your tickets online and skip the line!</p>
+                        <a href="#" class="btn btn-primary">Buy Tickets Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="conservation" class="section-padding container">
+            <div class="glass" style="padding: var(--space-xl); text-align: center;">
+                <h2 class="reveal">Protecting Our Oceans</h2>
+                <p class="reveal" style="max-width: 800px; margin-inline: auto; margin-block: var(--space-m);">Aqua Blue
+                    is committed to marine conservation and research. 10% of every ticket goes directly to ocean cleanup
+                    and coral restoration projects worldwide.</p>
+                <a href="#" class="reveal btn btn-primary"
+                    style="background-color: transparent; border: 2px solid var(--clr-teal-400); color: var(--clr-teal-400);">Learn
+                    More About Our Impact</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-about">
+                <div class="logo" style="margin-bottom: var(--space-s);">AQUA BLUE</div>
+                <p>Inspiring ocean conservation through education and wonder.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#exhibits">Exhibits</a></li>
+                    <li><a href="#visit">Visit</a></li>
+                    <li><a href="#conservation">Conservation</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>123 Deep Sea Ave, Blue Bay</p>
+                <p>Email: hello@aquablue.com</p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aqua Blue Aquarium. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
